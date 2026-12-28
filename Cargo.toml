@@ -16,3 +16,6 @@ path = "ITP1/ITP1_1_C/main.rs"
 [[bin]]
 name = "ITP1_1_D"
 path = "ITP1/ITP1_1_D/main.rs"
+[[bin]]
+name = "ITP1_2_A"
+path = "ITP1/ITP1_2_A/main.rs"
