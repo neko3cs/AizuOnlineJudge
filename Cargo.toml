@@ -4,7 +4,9 @@ version = "0.1.0"
 edition = "2024"
 publish = false
 
-# 問題を追加するたびに [[bin]] を1つ追記する
 [[bin]]
 name = "ITP1_1_A"
 path = "ITP1/ITP1_1_A/main.rs"
+[[bin]]
+name = "ITP1_1_B"
+path = "ITP1/ITP1_1_B/main.rs"
